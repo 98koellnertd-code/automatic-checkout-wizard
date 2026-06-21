@@ -1,0 +1,22 @@
+# --- Geheimnisse / Konfiguration (niemals hochladen) ---
+wp-config.php
+
+# --- Fremd-Code (wird per Composer installiert) ---
+vendor/
+composer.lock
+
+# --- System-Müll ---
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# --- Editor-/IDE-Dateien ---
+.idea/
+.vscode/
+*.sublime-*
+*.swp
+*~
+
+# --- Logs & Temp ---
+*.log
+*.tmp
